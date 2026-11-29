@@ -106,7 +106,7 @@
             "open_issues": 0,
             "owner": "andybrewer",
             "repo": "mvp",
-            "stars": 5129,
+            "stars": 5127,
             "topics": [
               "classless",
               "classless-css",
@@ -133,7 +133,7 @@
             "open_issues": 1,
             "owner": "kevquirk",
             "repo": "simple.css",
-            "stars": 5032,
+            "stars": 5030,
             "topics": [
               "css",
               "css3",
@@ -158,7 +158,7 @@
             "open_issues": 19,
             "owner": "oxalorg",
             "repo": "sakura",
-            "stars": 4392,
+            "stars": 4391,
             "topics": [
               "classless",
               "classless-theme",
@@ -249,7 +249,7 @@
             "open_issues": 16,
             "owner": "franciscop",
             "repo": "picnic",
-            "stars": 3872,
+            "stars": 3871,
             "topics": []
           },
           "first_seen": "2026-08-28T06:58:08.433Z"
@@ -272,11 +272,11 @@
             "id": 2126244,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-26T06:55:29Z",
-            "open_issues": 245,
+            "last_commit": "2026-11-29T01:12:27Z",
+            "open_issues": 227,
             "owner": "twbs",
             "repo": "bootstrap",
-            "stars": 175115,
+            "stars": 175117,
             "topics": [
               "bootstrap",
               "css",
@@ -305,7 +305,7 @@
             "open_issues": 524,
             "owner": "jgthms",
             "repo": "bulma",
-            "stars": 50029,
+            "stars": 50027,
             "topics": [
               "css",
               "css-framework",
@@ -407,11 +407,11 @@
             "id": 84835535,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T22:32:09Z",
-            "open_issues": 1179,
+            "last_commit": "2026-11-28T14:14:13Z",
+            "open_issues": 1181,
             "owner": "carbon-design-system",
             "repo": "carbon",
-            "stars": 9656,
+            "stars": 9659,
             "topics": [
               "design-system",
               "hacktoberfest",
@@ -438,7 +438,7 @@
             "open_issues": 187,
             "owner": "uswds",
             "repo": "uswds",
-            "stars": 7253,
+            "stars": 7255,
             "topics": [
               "design",
               "design-systems",
@@ -642,10 +642,10 @@
             "language": "Vue",
             "license": "MIT",
             "last_commit": "2026-11-27T14:39:44Z",
-            "open_issues": 32,
+            "open_issues": 33,
             "owner": "beercss",
             "repo": "beercss",
-            "stars": 2651,
+            "stars": 2652,
             "topics": [
               "css",
               "design-system",
@@ -711,10 +711,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-27T11:22:26Z",
-            "open_issues": 116,
+            "open_issues": 117,
             "owner": "tailwindlabs",
             "repo": "tailwindcss",
-            "stars": 98857,
+            "stars": 98900,
             "topics": [
               "css",
               "css-framework",
@@ -743,7 +743,7 @@
             "open_issues": 76,
             "owner": "argyleink",
             "repo": "open-props",
-            "stars": 5588,
+            "stars": 5589,
             "topics": [
               "css",
               "css-colors",
@@ -806,7 +806,7 @@
             "open_issues": 44,
             "owner": "jdan",
             "repo": "98.css",
-            "stars": 11645,
+            "stars": 11648,
             "topics": [
               "css",
               "design-system",
@@ -832,7 +832,7 @@
             "open_issues": 8,
             "owner": "edwardtufte",
             "repo": "tufte-css",
-            "stars": 6597,
+            "stars": 6599,
             "topics": [
               "css",
               "tufte-css"
@@ -915,7 +915,7 @@
             "open_issues": 24,
             "owner": "botoxparty",
             "repo": "XP.css",
-            "stars": 3160,
+            "stars": 3162,
             "topics": []
           },
           "first_seen": "2026-08-28T06:58:08.433Z"
@@ -936,7 +936,7 @@
             "open_issues": 10,
             "owner": "khang-nd",
             "repo": "7.css",
-            "stars": 2496,
+            "stars": 2497,
             "topics": [
               "css",
               "html",
@@ -963,7 +963,7 @@
             "open_issues": 4,
             "owner": "vinibiavatti1",
             "repo": "TuiCss",
-            "stars": 1992,
+            "stars": 1993,
             "topics": [
               "ascii",
               "css",
@@ -999,7 +999,7 @@
             "open_issues": 7,
             "owner": "Slicejack",
             "repo": "bojler",
-            "stars": 1045,
+            "stars": 1044,
             "topics": [
               "css",
               "css-framework",
@@ -1132,7 +1132,7 @@
                 "open_issues": 124,
                 "owner": "picocss",
                 "repo": "pico",
-                "stars": 16805,
+                "stars": 16803,
                 "topics": [
                   "css",
                   "css-framework",
@@ -1166,7 +1166,7 @@
                 "open_issues": 89,
                 "owner": "tachyons-css",
                 "repo": "tachyons",
-                "stars": 11729,
+                "stars": 11728,
                 "topics": [
                   "css",
                   "design",
@@ -1197,7 +1197,7 @@
                 "open_issues": 0,
                 "owner": "thoughtbot",
                 "repo": "bourbon",
-                "stars": 8983,
+                "stars": 8982,
                 "topics": [
                   "bourbon",
                   "bourbon-family",
@@ -1227,7 +1227,7 @@
                 "open_issues": 22,
                 "owner": "csstools",
                 "repo": "sanitize.css",
-                "stars": 5311,
+                "stars": 5312,
                 "topics": [
                   "css",
                   "normalization",
@@ -1252,7 +1252,7 @@
                 "open_issues": 20,
                 "owner": "Andy-set-studio",
                 "repo": "modern-css-reset",
-                "stars": 2950,
+                "stars": 2951,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:58:08.433Z"
@@ -1297,7 +1297,7 @@
                 "open_issues": 37,
                 "owner": "jensimmons",
                 "repo": "cssremedy",
-                "stars": 2222,
+                "stars": 2223,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:58:08.433Z"
@@ -1429,7 +1429,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:47:13.212Z",
+    "last_updated": "2026-11-29T03:49:22.982Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of awesome CSS frameworks in 2026",
